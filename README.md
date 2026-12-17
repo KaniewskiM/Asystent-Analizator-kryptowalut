@@ -1,4 +1,4 @@
-# 🚀 Krypto Asystent AI
+# Asystent - Analizator kryptowalut
 
 Profesjonalna aplikacja desktopowa zbudowana w **Qt 6**, służąca do edukacji, analizy rynkowej i śledzenia nowości ze świata kryptowalut. Projekt integruje sztuczną inteligencję (Ollama/Llama 3.1 & Google Gemini) z danymi giełdowymi w czasie rzeczywistym.
 
